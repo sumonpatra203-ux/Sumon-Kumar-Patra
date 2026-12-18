@@ -1,0 +1,8 @@
+This project focuses on Student Grade Classification using the Decision Tree Classification algorithm in Python. It uses student academic data, including internal marks, examination marks, attendance percentage, and assignments completed, to predict student grades (A, B, C, and D). The project includes data preprocessing, data visualization, model training, prediction, and performance evaluation using accuracy, precision, recall, F1-score, and a confusion matrix.
+
+**Tools & Technologies:** Python, Google Colab, Pandas, NumPy, Matplotlib, Seaborn, and Scikit-learn.
+
+**Dataset:** sumon_decision_tree.xlsx
+
+**Target Variable:** grade
+python machine-learning decision-tree classification student-performance google-colab data-science scikit-learn
